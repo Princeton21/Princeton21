@@ -53,20 +53,20 @@
 <div align="center">
 <a href="https://www.chess.com/member/Princeton21">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://chess-readme-card.nfc-memory-frame.workers.dev/api/card?username=Princeton21&tz=Asia/Kolkata&card=profile&size=l&theme=dark">
-    <img alt="chess.com ratings and 64-day activity for Princeton21" width="100%" src="https://chess-readme-card.nfc-memory-frame.workers.dev/api/card?username=Princeton21&tz=Asia/Kolkata&card=profile&size=l&theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://chess-readme-cards.pages.dev/api/card?username=Princeton21&tz=Asia/Kolkata&card=profile&size=l&theme=dark">
+    <img alt="chess.com ratings and 64-day activity for Princeton21" width="100%" src="https://chess-readme-cards.pages.dev/api/card?username=Princeton21&tz=Asia/Kolkata&card=profile&size=l&theme=light">
   </picture>
 </a>
 <a href="https://www.chess.com/member/Princeton21">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://chess-readme-card.nfc-memory-frame.workers.dev/api/card?username=Princeton21&tz=Asia/Kolkata&card=replay&size=m&theme=dark">
-    <img alt="Princeton21's highest-rated win this window" width="49%" src="https://chess-readme-card.nfc-memory-frame.workers.dev/api/card?username=Princeton21&tz=Asia/Kolkata&card=replay&size=m&theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://chess-readme-cards.pages.dev/api/card?username=Princeton21&tz=Asia/Kolkata&card=replay&size=m&theme=dark">
+    <img alt="Princeton21's highest-rated win this window" width="49%" src="https://chess-readme-cards.pages.dev/api/card?username=Princeton21&tz=Asia/Kolkata&card=replay&size=m&theme=light">
   </picture>
 </a>
 <a href="https://www.chess.com/member/Princeton21">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://chess-readme-card.nfc-memory-frame.workers.dev/api/card?username=Princeton21&tz=Asia/Kolkata&card=mates&size=m&theme=dark">
-    <img alt="Princeton21's checkmates by piece" width="49%" src="https://chess-readme-card.nfc-memory-frame.workers.dev/api/card?username=Princeton21&tz=Asia/Kolkata&card=mates&size=m&theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://chess-readme-cards.pages.dev/api/card?username=Princeton21&tz=Asia/Kolkata&card=mates&size=m&theme=dark">
+    <img alt="Princeton21's checkmates by piece" width="49%" src="https://chess-readme-cards.pages.dev/api/card?username=Princeton21&tz=Asia/Kolkata&card=mates&size=m&theme=light">
   </picture>
 </a>
 </div>
